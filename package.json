@@ -4,7 +4,7 @@
   "description": "prompting wizardly",
   "version": "4.0.0",
   "repository": {
-    "url": "git+https://github.com/v-kchindam-infy/promzard.git",
+    "url": "git+https://github.com/npm/promzard.git",
     "type": "git"
   },
   "dependencies": {
